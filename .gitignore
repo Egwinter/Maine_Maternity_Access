@@ -1,0 +1,30 @@
+# Archives and cache
+archive/
+cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor settings
+.vscode/
+
+# Road network files
+*.osm.pbf
+*.osrm
+*.osrm.*
+*.graphml
+
+# Third-party population data
+data/zip_population_2024.xlsx
+data/zip_population_2024.csv
+results/annual_access_with_population.csv
+
+# Temporary files
+*.gpkg-wal
+*.gpkg-shm
+.env
+.DS_Store
+Thumbs.db
